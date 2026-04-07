@@ -1,0 +1,1 @@
+namespace practica.Domain.Enum;
