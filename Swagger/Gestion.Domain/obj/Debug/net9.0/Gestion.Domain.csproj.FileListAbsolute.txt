@@ -1,0 +1,11 @@
+C:\Users\user\Documents\Swagger\Gestion.Domain\obj\Debug\net9.0\Gestion.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\Swagger\Gestion.Domain\obj\Debug\net9.0\Gestion.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Documents\Swagger\Gestion.Domain\obj\Debug\net9.0\Gestion.Domain.AssemblyInfo.cs
+C:\Users\user\Documents\Swagger\Gestion.Domain\obj\Debug\net9.0\Gestion.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\Swagger\Gestion.Domain\bin\Debug\net9.0\Gestion.Domain.deps.json
+C:\Users\user\Documents\Swagger\Gestion.Domain\bin\Debug\net9.0\Gestion.Domain.dll
+C:\Users\user\Documents\Swagger\Gestion.Domain\bin\Debug\net9.0\Gestion.Domain.pdb
+C:\Users\user\Documents\Swagger\Gestion.Domain\obj\Debug\net9.0\Gestion.Domain.dll
+C:\Users\user\Documents\Swagger\Gestion.Domain\obj\Debug\net9.0\refint\Gestion.Domain.dll
+C:\Users\user\Documents\Swagger\Gestion.Domain\obj\Debug\net9.0\Gestion.Domain.pdb
+C:\Users\user\Documents\Swagger\Gestion.Domain\obj\Debug\net9.0\ref\Gestion.Domain.dll
